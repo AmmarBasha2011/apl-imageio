@@ -1,0 +1,20 @@
+{
+  "name": "imageio",
+  "package": "imageio",
+  "version": "1.0.0",
+  "title": "مكتبة imageio — قراءة وكتابة الصور للغة APL",
+  "description": "قراءة وكتابة الصور. كلمات عربية للغة APL تلف حزمة imageio.",
+  "entry": "imageio_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "imageio"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "imageio"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-imageio"
+}
